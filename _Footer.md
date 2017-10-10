@@ -1,5 +1,5 @@
 # 功耗
-# Ａndroid
+# Android
 # Java
 # Linux
 # 证券投资学
